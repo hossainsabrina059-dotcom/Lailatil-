@@ -1,0 +1,6 @@
+{
+  "name": "Lailatil Account Handler",
+  "description": "Business finance and ledger management system for Lailatil, tracking income, expenses, account balances, transfers, and historical reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
